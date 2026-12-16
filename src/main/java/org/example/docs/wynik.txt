@@ -1,0 +1,2 @@
+Sequential Time: 403
+Parallel Time: 202
